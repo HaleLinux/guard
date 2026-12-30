@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/Hale-Linux/guard/internal/rules"
+	"github.com/HaleLinux/guard/internal/rules"
 )
 
 func TestWrite(t *testing.T) {

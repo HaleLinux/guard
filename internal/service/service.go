@@ -18,14 +18,14 @@ import (
 
 	"github.com/cilium/ebpf/ringbuf"
 
-	"github.com/Hale-Linux/guard/internal/book"
-	"github.com/Hale-Linux/guard/internal/config"
-	"github.com/Hale-Linux/guard/internal/journal"
-	"github.com/Hale-Linux/guard/internal/kernel"
-	"github.com/Hale-Linux/guard/internal/place"
-	"github.com/Hale-Linux/guard/internal/rules"
-	"github.com/Hale-Linux/guard/internal/status"
-	"github.com/Hale-Linux/guard/internal/watch"
+	"github.com/HaleLinux/guard/internal/book"
+	"github.com/HaleLinux/guard/internal/config"
+	"github.com/HaleLinux/guard/internal/journal"
+	"github.com/HaleLinux/guard/internal/kernel"
+	"github.com/HaleLinux/guard/internal/place"
+	"github.com/HaleLinux/guard/internal/rules"
+	"github.com/HaleLinux/guard/internal/status"
+	"github.com/HaleLinux/guard/internal/watch"
 )
 
 // Paths are the files the service works with.

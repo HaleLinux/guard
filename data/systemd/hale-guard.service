@@ -6,7 +6,7 @@
 # holds it up once, for TimeoutStartSec: while it rests before the next try nothing waits.
 [Unit]
 Description=Watches over the assistant
-Documentation=https://github.com/Hale-Linux/guard
+Documentation=https://github.com/HaleLinux/guard
 After=systemd-tmpfiles-setup.service local-fs.target
 Before=systemd-user-sessions.service
 ConditionKernelCommandLine=!hale.guard=off

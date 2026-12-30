@@ -6,7 +6,7 @@ import (
 	"net/netip"
 	"time"
 
-	"github.com/Hale-Linux/guard/internal/kernel"
+	"github.com/HaleLinux/guard/internal/kernel"
 )
 
 // Line is something to write down.

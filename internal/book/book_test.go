@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Hale-Linux/guard/internal/journal"
-	"github.com/Hale-Linux/guard/internal/kernel"
-	"github.com/Hale-Linux/guard/internal/rules"
+	"github.com/HaleLinux/guard/internal/journal"
+	"github.com/HaleLinux/guard/internal/kernel"
+	"github.com/HaleLinux/guard/internal/rules"
 )
 
 type notes struct {

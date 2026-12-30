@@ -12,7 +12,7 @@ import (
 	"github.com/cilium/ebpf"
 	"github.com/cilium/ebpf/btf"
 
-	"github.com/Hale-Linux/guard/internal/rules"
+	"github.com/HaleLinux/guard/internal/rules"
 )
 
 // at says where a field lies, from the description that is in the compiled programs.

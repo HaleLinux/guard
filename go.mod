@@ -1,4 +1,4 @@
-module github.com/Hale-Linux/guard
+module github.com/HaleLinux/guard
 
 go 1.27
 

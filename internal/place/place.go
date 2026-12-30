@@ -13,8 +13,8 @@ import (
 
 	"golang.org/x/sys/unix"
 
-	"github.com/Hale-Linux/guard/internal/kernel"
-	"github.com/Hale-Linux/guard/internal/rules"
+	"github.com/HaleLinux/guard/internal/kernel"
+	"github.com/HaleLinux/guard/internal/rules"
 )
 
 // Mounts is the list of what is mounted. Polling it for a priority event tells of

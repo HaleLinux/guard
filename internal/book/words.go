@@ -5,9 +5,9 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/Hale-Linux/guard/internal/journal"
-	"github.com/Hale-Linux/guard/internal/kernel"
-	"github.com/Hale-Linux/guard/internal/rules"
+	"github.com/HaleLinux/guard/internal/journal"
+	"github.com/HaleLinux/guard/internal/kernel"
+	"github.com/HaleLinux/guard/internal/rules"
 )
 
 // Words for what was done to something: tried, and the name for the journal's field.

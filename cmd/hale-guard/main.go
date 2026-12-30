@@ -14,9 +14,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/Hale-Linux/guard/internal/config"
-	"github.com/Hale-Linux/guard/internal/journal"
-	"github.com/Hale-Linux/guard/internal/service"
+	"github.com/HaleLinux/guard/internal/config"
+	"github.com/HaleLinux/guard/internal/journal"
+	"github.com/HaleLinux/guard/internal/service"
 )
 
 // Version is set when it is built.

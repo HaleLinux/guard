@@ -12,7 +12,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/Hale-Linux/guard/internal/rules"
+	"github.com/HaleLinux/guard/internal/rules"
 )
 
 // The two modes.
